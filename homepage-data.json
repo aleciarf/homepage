@@ -229,6 +229,70 @@
       "text": "[PIP2] Revise media for SJ_A2_003",
       "done": false,
       "color": ""
+    },
+    {
+      "id": "pip2-v2-e85bb9b96cf6109c8c47543297135bfde91c1f30dd33f9f2decc18754929968c-qc",
+      "done": false,
+      "date": "",
+      "text": "QC content for SJ_A2_068 (1/4)",
+      "status": "Assigned",
+      "color": "#8245bb",
+      "links": [
+        "",
+        "",
+        ""
+      ],
+      "sourceName": "SJ_A2_068",
+      "kind": "qc",
+      "stage": 1
+    },
+    {
+      "id": "pip2-v2-9f72541aa9ad8965bff3d916b3c23ae541a0559db6c77a2d0e54a16e378df94c-qc",
+      "done": false,
+      "date": "",
+      "text": "QC content for SJ_A2_069 (1/4)",
+      "status": "Assigned",
+      "color": "#8245bb",
+      "links": [
+        "",
+        "",
+        ""
+      ],
+      "sourceName": "SJ_A2_069",
+      "kind": "qc",
+      "stage": 1
+    },
+    {
+      "id": "pip2-v2-7a79091e2824ab4b4fb5ee8c1162cc4496798d1de010f9b5e5f808ed7a7cd8f4-qc",
+      "done": false,
+      "date": "",
+      "text": "QC content for SJ_A2_096 (1/4)",
+      "status": "Assigned",
+      "color": "#8245bb",
+      "links": [
+        "",
+        "",
+        ""
+      ],
+      "sourceName": "SJ_A2_096",
+      "kind": "qc",
+      "stage": 1
+    },
+    {
+      "id": "pip2-v2-77db2eb09fc4d4f3ed7671782d86156bbeeae7b464a83dbedf8910dbe3580dfd-qc",
+      "done": false,
+      "date": "",
+      "text": "QC content for SJ_A2_097 (1/4)",
+      "status": "Assigned",
+      "color": "#8245bb",
+      "links": [
+        "",
+        "",
+        ""
+      ],
+      "sourceName": "SJ_A2_097",
+      "kind": "qc",
+      "stage": 1
     }
   ]
 }
