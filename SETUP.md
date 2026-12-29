@@ -5,7 +5,6 @@ Upload these files into the root of your existing GitHub homepage repository, ke
 - functions/_middleware.js
 - _routes.json
 - build.mjs
-- vendor/three.module.js (bundled Three.js renderer; preserve its MIT license header)
 
 Cloudflare Pages Git deployment settings:
 - Framework: None
@@ -56,16 +55,11 @@ Cloudflare authentication protects this Cloudflare deployment. A public GitHub r
 
 This package was checked with mocked Google responses. Live OAuth requires your own client configuration and production domain.
 
-## Island interface
-This first island version uses original simple low-poly buildings and two cats. It is an isometric 3D scene, not the finished art from the reference site.
-- Tap the ground to walk. Movement follows a grid route around buildings.
-- Library opens Bookmarks; Files opens Inventory; Cottage opens Notes; Noticeboard opens To-do and Calendar.
-- A second cat wanders automatically. Reduced-motion preference disables automatic wandering and walking bob.
-- Classic view restores the previous layout with all its existing shortcut/profile/editing features.
-- Google sign-in middleware and configuration are unchanged.
-- WebGL is required for the island; tool buttons and Classic view remain available if it fails.
-- Automated checks cover panel relocation/restoration and OAuth. A rendered browser/WebGL visual review was not available in this environment.
 
-Island updates: panels overlay the stationary map with a reduced-motion-aware pop animation. Expanded woodland includes mushrooms. Sun, moon, ambient light and sky run on a synchronized 30-minute day, including elapsed time while the tab is inactive.
+## Planner update
 
-Latest package: full-viewport circular mushroom islands; original panels and dialogs overlay the stationary scene. Includes five animals, persistent graphics settings, live content summaries, and local/GitHub sync status. Keep your existing asset/assets folders when updating the repository. The 3D engine is embedded in index.html.
+Extract the ZIP into your existing repository root. Keep both profile JSON files, asset/ and assets/. If you already have the same Cloudflare middleware and build settings, replacing index.html is sufficient. Do not upload the ZIP as a single file.
+
+Select Rules & files in To-do. Profile file changes apply only in this browser and reload the page. Use a dedicated profile JSON filename. Save your changes before switching. Profile rules and day notes save locally and travel with manual GitHub saves. Use the updated homepage on every device because older builds may drop the new fields on save.
+
+Choose a date, then + Note. Save an empty note to delete it. Gold marks a note and green underlining marks a dated task. Select a day for the full text. Long hover previews are shortened. Add a file to Inventory first, then select it on the task. The arrow opens the linked file.
