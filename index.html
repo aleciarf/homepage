@@ -378,9 +378,36 @@ body:has(#planner>.expanded){overflow:hidden}
 #planner #launch .shortcut-slots{align-items:center}
 #planner #launch .slot-open,#planner #launch .slot-add{margin:0;top:0;position:relative}
 @media(max-width:480px){.shell .topline{gap:5px}.profile-picker{gap:5px}.google-account summary{font-size:11px;padding:6px}}
-</style></head><body><div class="shell"><div class="topline"><span class="tiny">Homepage</span><div class="profile-picker"><button id="profileSwitch" class="profile-switch" type="button" role="switch" aria-checked="false" aria-label="Switch to profile 2"><span></span></button><button id="githubSettingsButton" type="button" aria-label="GitHub settings" aria-haspopup="dialog" aria-controls="githubSettingsDialog">Settings</button></div></div><div class="site"><header class="mast"><time id="liveClock" class="live-clock" aria-label="Current date and time"></time></header><section class="feature-stage" id="banner"><div class="feature-bubble"><svg class="blob-shape" viewBox="0 0 780 330" preserveAspectRatio="none" aria-hidden="true"><path d="M 91 48 C 184 12 299 15 392 18 C 505 20 622 12 696 47 C 755 75 774 119 757 179 C 742 252 686 290 592 284 C 506 278 434 272 347 284 C 250 298 165 295 95 273 C 30 250 13 186 24 135 C 33 94 49 64 91 48 Z"/></svg><div class="bubble-heading"><h2 class="arched-title"><svg viewBox="0 0 780 160" role="img" aria-label="Feature title" preserveAspectRatio="xMidYMid meet"><defs><path id="featureTitleCurve" d="M 55 108 Q 390 48 725 108"/><path id="featureSubtitleCurve" d="M 55 139 Q 390 79 725 139"/></defs><text><textPath id="bannerTitle" href="#featureTitleCurve" startOffset="50%" text-anchor="middle">A little space for something special</textPath></text><text class="feature-subtitle"><textPath id="bannerSub" href="#featureSubtitleCurve" startOffset="50%" text-anchor="middle">Your shortcuts will live here.</textPath></text></svg></h2></div><div class="shortcut-slots" aria-label="App and website shortcuts"></div></div><button class="mini-btn edit-banner" data-edit="banner" aria-label="Edit feature area" title="Edit feature area">✎</button><div class="character-placeholder"><button class="character-frame" id="characterSlot" type="button" data-edit="character" aria-label="Add character image"><span>＋</span><strong>Add character</strong></button></div></section><div class="layout"><aside class="side"><section class="card"><div class="card-head"><h2 class="right-panel-heading">Passport</h2><button class="remove" data-edit="profile" aria-label="Edit profile">✎</button></div><div class="profile"><div class="passport-photo"><div class="avatar" id="avatar">☘</div></div><div class="passport-info"><h2 id="profileName">Your name</h2><p id="profileBio">A little introduction goes here. Make this space yours!</p></div></div></section><section class="card"><div class="card-head"><h2 class="right-panel-heading">Utilities</h2><button id="utilityEdit" class="remove" aria-label="Edit utilities" aria-pressed="false">✎</button></div><div id="utilitySlots" class="utility-slots"></div></section></aside><main class="content"><nav class="tabs" aria-label="Sections"><button class="tab active" data-tab="bookmarks" aria-selected="true">Bookmarks</button><button class="tab" data-tab="calendar" aria-selected="false">Calendar</button><button class="tab" data-tab="notes" aria-selected="false">Notes</button><button class="tab" data-tab="inventory" aria-selected="false">Inventory</button></nav><section class="panel active" id="bookmarks"><div id="bookmarkList"></div></section><section class="panel" id="calendar"><div class="home-calendar"><div class="calendar-toolbar"><h2 id="calendarMonth" aria-live="polite"></h2><div class="calendar-controls"><button id="calendarPrev" type="button" class="mini-btn" aria-label="Previous month">‹</button><button id="calendarToday" type="button" class="mini-btn">Today</button><button id="calendarNext" type="button" class="mini-btn" aria-label="Next month">›</button></div></div><div class="calendar-grid" aria-hidden="true"><span class="calendar-weekday">Sun</span><span class="calendar-weekday">Mon</span><span class="calendar-weekday">Tue</span><span class="calendar-weekday">Wed</span><span class="calendar-weekday">Thu</span><span class="calendar-weekday">Fri</span><span class="calendar-weekday">Sat</span></div><div id="calendarDays" class="calendar-grid" aria-label="Choose a date"></div><div class="calendar-agenda"><h3 id="calendarSelectedDate"></h3><div id="calendarEvents"></div><form id="calendarEntryForm" class="calendar-entry-form"><label>Entry<input id="calendarEntryTitle" maxlength="180" placeholder="Add an event or reminder…" required></label><label>Time (optional)<input id="calendarEntryTime" type="time"></label><button id="calendarAdd" class="mini-btn" type="submit">Add</button></form><p id="calendarStatus" role="status" aria-live="polite" class="calendar-empty"></p></div></div></section><section class="panel" id="notes"><form id="noteComposer" class="note-composer"><label for="noteText">New post</label><textarea id="noteText" name="text" rows="3" maxlength="1000" placeholder="Write a little note…" required></textarea><div class="note-compose-actions"><label for="noteDate">Date <input id="noteDate" name="date" type="date" required></label><button type="submit" class="mini-btn">Post</button></div><p id="noteComposeStatus" role="status" aria-live="polite"></p></form><div id="postList"></div></section><section class="panel" id="inventory"><div id="kitRoot"></div></section></main></div></div><p class="footer">made with <span>♡</span> and a little bit of clover</p></div><dialog id="editor"><div class="card-head"><span id="dialogTitle">Edit</span><button class="remove" id="closeDialog" aria-label="Close">×</button></div><form class="dialog-body form" id="editForm"><div id="fields"></div><div class="actions"><button type="button" class="action" id="cancelDialog">Cancel</button><button class="action primary" type="submit">Save</button></div></form></dialog><script>
+</style><style>
+#planner,#planner *{scrollbar-width:none}
+#planner *::-webkit-scrollbar{display:none;width:0;height:0}
+#planner>.card:has(>.profile){display:flex;flex-direction:column;overflow:hidden}
+#planner>.card>.profile{height:auto;min-height:0;flex:1 1 auto;flex-wrap:nowrap;overflow:auto}
+#planner .passport-info{min-width:0;min-height:0;max-height:100%}
+#planner .passport-photo{flex:none}
+#planner .passport-info p{margin:4px 0}
+#planner #launch .shortcut-slots>.shortcut-slot{transform:none!important;justify-self:center;align-self:center;display:grid;place-items:center;width:45px;height:45px}
+#planner #launch .shortcut-slots{grid-template-rows:repeat(3,45px);align-content:center}
+#planner #launch .slot-open,#planner #launch .slot-add{width:100%;height:100%;transform:none!important}
+#planner .zoom-card,#planner #rulesBtn{background:transparent;border:0;box-shadow:none;color:#798f67;opacity:.72;line-height:1;font:13px/1 Arial;padding:0;margin:0 2px;width:24px;height:24px;vertical-align:middle}
+#planner #rulesBtn{font-size:16px}
+#planner .zoom-card:hover,#planner #rulesBtn:hover,#planner .zoom-card:focus-visible,#planner #rulesBtn:focus-visible{opacity:1;background:#edf5de;color:#416335}
+#taskOptions fieldset{border:1px solid #cdddba;border-radius:10px;padding:10px}
+#taskOptions fieldset label{display:flex;align-items:center;margin:5px 0}
+#taskOptions details>label{margin-top:8px}
+#taskOptions{max-height:88vh;overflow:auto}
+#bookmarks strong{scroll-behavior:auto}
+</style></head><body><div class="shell"><div class="topline"><span class="tiny">Homepage</span><div class="profile-picker"><button id="profileSwitch" class="profile-switch" type="button" role="switch" aria-checked="false" aria-label="Switch to profile 2"><span></span></button><button id="githubSettingsButton" type="button" aria-label="GitHub settings" aria-haspopup="dialog" aria-controls="githubSettingsDialog">Settings</button></div></div><div class="site"><header class="mast"><time id="liveClock" class="live-clock" aria-label="Current date and time"></time></header><section class="feature-stage" id="banner"><div class="feature-bubble"><svg class="blob-shape" viewBox="0 0 780 330" preserveAspectRatio="none" aria-hidden="true"><path d="M 91 48 C 184 12 299 15 392 18 C 505 20 622 12 696 47 C 755 75 774 119 757 179 C 742 252 686 290 592 284 C 506 278 434 272 347 284 C 250 298 165 295 95 273 C 30 250 13 186 24 135 C 33 94 49 64 91 48 Z"/></svg><div class="bubble-heading"><h2 class="arched-title"><svg viewBox="0 0 780 160" role="img" aria-label="Feature title" preserveAspectRatio="xMidYMid meet"><defs><path id="featureTitleCurve" d="M 55 108 Q 390 48 725 108"/><path id="featureSubtitleCurve" d="M 55 139 Q 390 79 725 139"/></defs><text><textPath id="bannerTitle" href="#featureTitleCurve" startOffset="50%" text-anchor="middle">A little space for something special</textPath></text><text class="feature-subtitle"><textPath id="bannerSub" href="#featureSubtitleCurve" startOffset="50%" text-anchor="middle">Your shortcuts will live here.</textPath></text></svg></h2></div><div class="shortcut-slots" aria-label="App and website shortcuts"></div></div><button class="mini-btn edit-banner" data-edit="banner" aria-label="Edit feature area" title="Edit feature area">✎</button><div class="character-placeholder"><button class="character-frame" id="characterSlot" type="button" data-edit="character" aria-label="Add character image"><span>＋</span><strong>Add character</strong></button></div></section><div class="layout"><aside class="side"><section class="card"><div class="card-head">Passport<button class="remove" data-edit="profile" aria-label="Edit profile">✎</button></div><div class="profile"><div class="passport-photo"><div class="avatar" id="avatar">☘</div></div><div class="passport-info"><h2 id="profileName">Your name</h2><p id="profileBio">A little introduction goes here. Make this space yours!</p></div></div></section><section class="card"><div class="card-head"><span>Utilities</span><button id="utilityEdit" class="remove" aria-label="Edit utilities" aria-pressed="false">✎</button></div><div id="utilitySlots" class="utility-slots"></div></section></aside><main class="content"><nav class="tabs" aria-label="Sections"><button class="tab active" data-tab="bookmarks" aria-selected="true">Bookmarks</button><button class="tab" data-tab="calendar" aria-selected="false">Calendar</button><button class="tab" data-tab="notes" aria-selected="false">Notes</button><button class="tab" data-tab="inventory" aria-selected="false">Inventory</button></nav><section class="panel active" id="bookmarks"><div id="bookmarkList"></div></section><section class="panel" id="calendar"><div class="home-calendar"><div class="calendar-toolbar"><h2 id="calendarMonth" aria-live="polite"></h2><div class="calendar-controls"><button id="calendarPrev" type="button" class="mini-btn" aria-label="Previous month">‹</button><button id="calendarToday" type="button" class="mini-btn">Today</button><button id="calendarNext" type="button" class="mini-btn" aria-label="Next month">›</button></div></div><div class="calendar-grid" aria-hidden="true"><span class="calendar-weekday">Sun</span><span class="calendar-weekday">Mon</span><span class="calendar-weekday">Tue</span><span class="calendar-weekday">Wed</span><span class="calendar-weekday">Thu</span><span class="calendar-weekday">Fri</span><span class="calendar-weekday">Sat</span></div><div id="calendarDays" class="calendar-grid" aria-label="Choose a date"></div><div class="calendar-agenda"><h3 id="calendarSelectedDate"></h3><div id="calendarEvents"></div><form id="calendarEntryForm" class="calendar-entry-form"><label>Entry<input id="calendarEntryTitle" maxlength="180" placeholder="Add an event or reminder…" required></label><label>Time (optional)<input id="calendarEntryTime" type="time"></label><button id="calendarAdd" class="mini-btn" type="submit">Add</button></form><p id="calendarStatus" role="status" aria-live="polite" class="calendar-empty"></p></div></div></section><section class="panel" id="notes"><form id="noteComposer" class="note-composer"><label for="noteText">New post</label><textarea id="noteText" name="text" rows="3" maxlength="1000" placeholder="Write a little note…" required></textarea><div class="note-compose-actions"><label for="noteDate">Date <input id="noteDate" name="date" type="date" required></label><button type="submit" class="mini-btn">Post</button></div><p id="noteComposeStatus" role="status" aria-live="polite"></p></form><div id="postList"></div></section><section class="panel" id="inventory"><div id="kitRoot"></div></section></main></div></div><p class="footer">made with <span>♡</span> and a little bit of clover</p></div><dialog id="editor"><div class="card-head"><span id="dialogTitle">Edit</span><button class="remove" id="closeDialog" aria-label="Close">×</button></div><form class="dialog-body form" id="editForm"><div id="fields"></div><div class="actions"><button type="button" class="action" id="cancelDialog">Cancel</button><button class="action primary" type="submit">Save</button></div></form></dialog><script>
 function updateClock(){let now=new Date();$('#liveClock').textContent=new Intl.DateTimeFormat(undefined,{weekday:'long',month:'short',day:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(now);$('#liveClock').dateTime=now.toISOString()}
 let notificationCounts={};let featureEditing=false;const initial={bannerTitle:'A little space for something special',bannerSub:'Your future feature belongs here.',bannerImage:'',name:'Your name',bio:'A little introduction goes here. Make this space yours!',avatar:'',characterImage:'',shortcuts:Array(12).fill(null),bookmarks:[{id:1,title:'Music',url:'https://open.spotify.com',appUrl:'spotify:',category:'Everyday',icon:'♫'},{id:2,title:'Inspiration',url:'https://www.pinterest.com',category:'Everyday',icon:'✿'},{id:3,title:'Videos',url:'https://www.youtube.com',category:'Everyday',icon:'▶'},{id:4,title:'Mail',url:'https://mail.google.com',category:'Useful',icon:'✉'},{id:5,title:'Maps',url:'https://maps.google.com',category:'Useful',icon:'⌖'}],posts:[{id:1,text:'Welcome to my little corner of the internet! ☘',date:'Sep 29, 2026'}]};const defaults=['homepage-data.json','home-page-2.json'];
+const taskKinds=['Write desc','Revise desc','Prep media','Revise media'];
+const prefsKey=()=> 'pip2-settings-'+activeProfile;
+function fetchPrefs(){return JSON.parse(localStorage.getItem(prefsKey())||'{}')}
+function visibleTask(t){
+ if(!t.id.startsWith('pip2-'))return true;
+ const p=fetchPrefs(),kind=taskKinds.find(k=>t.text.startsWith('[PIP2] '+k+' for '));
+ return !kind||(!p.off?.includes(kind)&&(!p.prefix||t.text.split(' for ')[1]?.toLowerCase().startsWith(p.prefix.toLowerCase())))
+}
 const PROFILE_FILES=defaults.map((d,i)=>localStorage.getItem('planner-file-'+i)||d);
 const profileKey=i=>'homepage-profile-'+i+(PROFILE_FILES[i]===defaults[i]?'':':'+PROFILE_FILES[i]);
 const profileDefaults=[structuredClone(initial),{...structuredClone(initial),bookmarks:[],posts:[]}];
@@ -410,7 +437,7 @@ function ghValidate(v){if(!v||typeof v!=='object'||Array.isArray(v))throw Error(
 async function ghRequest(path,method='GET',body){const token=storageNode('githubToken').value.trim();const headers={Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};if(token)headers.Authorization='Bearer '+token;if(method!=='GET'&&!token)throw Error('Enter a GitHub token to save this profile.');if(body)headers['Content-Type']='application/json';const response=await fetch('https://api.github.com/repos/'+GH_REPO+'/contents/'+path,{method,headers,body:body?JSON.stringify(body):undefined,cache:'no-store'});if(response.status===404&&method==='GET')return null;if(!response.ok)throw Error(response.status===409||response.status===422?'Repository changed. Reload the profile before saving; export a backup first.':response.status===401||response.status===403?'Check your token and repository Contents permission.':'GitHub request failed ('+response.status+').');return response.json()}
 function setStorageBusy(busy){storageBusy=busy;for(const id of ['ghSave','ghLoad','profileSwitch'])storageNode(id).disabled=busy;document.querySelectorAll('[data-add-category-link],[data-edit],[data-edit-bookmark],[data-delete-bookmark],[data-delete-note],[data-add-shortcut],[data-edit-shortcut]').forEach(el=>el.disabled=busy)}
 async function loadProfile(i,manual=false){const state=profileStates[i],revision=state.revision,generation=++loadGeneration;storageStatus('Loading Profile '+(i+1)+'…');try{const remote=await ghRequest(PROFILE_FILES[i]);if(generation!==loadGeneration||i!==activeProfile)return;if(!remote)throw Error('No repository data found for Profile '+(i+1)+'. Your local data is kept.');const next=ghValidate(JSON.parse(ghDecode(remote.content)));if(state.revision!==revision){storageStatus('Local changes kept. Save when ready.');return}if(state.dirty&&!manual){storageStatus('Local changes kept · Profile '+(i+1)+'. Save or export them before reloading.');return}state.data=next;state.sha=remote.sha;state.dirty=false;state.revision++;data=state.data;cacheProfile(i);render();storageStatus('Profile '+(i+1)+' loaded from '+PROFILE_FILES[i],'success')}catch(error){if(generation===loadGeneration&&i===activeProfile)storageStatus(error.message,'error')}}
-function switchProfile(){if(storageBusy||dlg.open)return;cacheProfile(activeProfile);activeProfile=activeProfile===0?1:0;localStorage.setItem('homepage-active-profile',String(activeProfile));data=profileStates[activeProfile].data;featureEditing=false;render();loadProfile(activeProfile)}
+function switchProfile(){if(storageBusy||dlg.open)return;cacheProfile(activeProfile);activeProfile=activeProfile===0?1:0;localStorage.setItem('homepage-active-profile',String(activeProfile));data=profileStates[activeProfile].data;featureEditing=false;render();if(fetchPrefs().auto!==false)loadProfile(activeProfile)}
 storageNode('profileSwitch').onclick=switchProfile;
 storageNode('ghLoad').onclick=async()=>{if(storageBusy)return;if(profileStates[activeProfile].dirty&&!confirm('Replace unsaved changes in this profile with its repository data? Export a backup first if needed.'))return;setStorageBusy(true);try{await loadProfile(activeProfile,true)}finally{setStorageBusy(false)}};
 async function uploadMedia(value,i,slot){if(!value||value.startsWith('assets/'))return value;let bytes,mime;if(value.startsWith('data:')){const match=value.match(/^data:(image\/(?:png|jpeg|webp|gif|svg\+xml));base64,([\s\S]+)$/);if(!match)throw Error('Unsupported image format. Use PNG, JPG, WebP or GIF.');mime=match[1];bytes=Uint8Array.from(atob(match[2]),c=>c.charCodeAt(0))}else{const url=new URL(value);if(!['http:','https:'].includes(url.protocol))throw Error('Unsupported image URL');const response=await fetch(url);if(!response.ok)throw Error('Could not download '+slot+' image to save in the repository.');mime=response.headers.get('content-type')?.split(';')[0];bytes=new Uint8Array(await response.arrayBuffer())}if(bytes.length>5*1024*1024)throw Error('Image exceeds 5 MB. Choose a smaller image.');const ext={'image/png':'png','image/jpeg':'jpg','image/webp':'webp','image/gif':'gif','image/svg+xml':'svg'}[mime];if(!ext)throw Error('Unsupported image format');const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');const path='assets/profile-'+(i+1)+'/'+digest+'.'+ext;const existing=await ghRequest(path);if(!existing){let binary='';for(let n=0;n<bytes.length;n+=8192)binary+=String.fromCharCode(...bytes.subarray(n,n+8192));await ghRequest(path,'PUT',{message:'Add Profile '+(i+1)+' '+slot+' image',content:btoa(binary)})}return path}
@@ -419,7 +446,7 @@ storageNode('ghSave').onclick=saveProfile;
 storageNode('ghExport').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=PROFILE_FILES[activeProfile];a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 // Keep the physical switch unavailable while an editor is open.
 const originalOpenEditor=openEditor;openEditor=function(...args){originalOpenEditor(...args);storageNode('profileSwitch').disabled=true};dlg.addEventListener('close',()=>{storageNode('profileSwitch').disabled=storageBusy});
-loadProfile(activeProfile);
+if(fetchPrefs().auto!==false)loadProfile(activeProfile);
 </script><script>
 const kitAssetLabels={textBackground:'TXT viewer background',back:'Back button',next:'Next button',slotNormal:'Item slot · normal',slotSelected:'Item slot · selected',checkboxNormal:'Checkbox · unchecked',checkboxSelected:'Checkbox · checked'};
 let kitEditing=false,kitSelected=new Set(),kitProfile=activeProfile,kitBusy=false,kitViewURL=null,kitViewerGeneration=0;
@@ -577,7 +604,7 @@ const days=document.getElementById('calendarDays');
 function dayTip(e){
  const b=e.target.closest('[data-calendar-date]');if(!b)return;
  const key=b.dataset.calendarDate,rect=b.getBoundingClientRect();
- const lines=[data.dayNotes?.[key],...(data.calendar||[]).filter(x=>x.date===key).map(x=>(x.time||'All day')+' · '+x.title),...(data.todos||[]).filter(x=>x.date===key).map(x=>(x.done?'✓ ':'□ ')+x.text)].filter(Boolean);
+ const lines=[data.dayNotes?.[key],...(data.calendar||[]).filter(x=>x.date===key).map(x=>(x.time||'All day')+' · '+x.title),...(data.todos||[]).filter(x=>visibleTask(x)&&x.date===key).map(x=>(x.done?'✓ ':'□ ')+x.text)].filter(Boolean);
  if(lines.length){const str=lines.join('\n');showCloud(dayCloud,str.length>200?str.slice(0,195)+'…':str,{x:rect.left+rect.width/2,y:rect.top})}else hideCloud(dayCloud)
 }
 for(const name of ['pointerover','focusin'])days.addEventListener(name,dayTip);
@@ -759,10 +786,10 @@ function taskControls(row,task){
 }
 
 function normalize(value){if(value===undefined)return [];if(!Array.isArray(value)||value.length>10000)throw Error('Invalid tasks');const ids=new Set();return value.map(x=>{if(!x||typeof x.id!=='string'||ids.has(x.id)||typeof x.text!=='string'||!x.text.trim()||x.text.length>1000||typeof x.done!=='boolean')throw Error('Invalid task');ids.add(x.id);return {id:x.id,text:x.text,done:x.done,date:validDay(x.date)?x.date:'',fileId:typeof x.fileId==='string'?x.fileId:''}})}
-const section=document.createElement('section');section.id='todoPanel';section.className='right-panel-section';section.innerHTML='<div class="todo-heading"><h2 class="right-panel-heading">To-do</h2><button type="button" class="mini-btn plain" id="rulesBtn">Rules &amp; files</button><span id="todoCount" aria-live="polite"></span></div><div id="todoActive"></div><details id="todoDone"><summary>Done (0)</summary><div id="todoCompleted"></div></details><form id="todoAddForm"><input id="todoText" maxlength="180" placeholder="Add a task…" aria-label="New task" required><input type="date" aria-label="Task date" id="newDue"><button type="submit" aria-label="Add task">＋</button></form>';
+const section=document.createElement('section');section.id='todoPanel';section.className='right-panel-section';section.innerHTML='<div class="todo-heading"><h2 class="right-panel-heading">To-do</h2><button type="button" class="mini-btn plain" id="rulesBtn" aria-label="Task settings" title="Task settings">⚙</button><span id="todoCount" aria-live="polite"></span></div><div id="todoActive"></div><details id="todoDone"><summary>Done (0)</summary><div id="todoCompleted"></div></details><form id="todoAddForm"><input id="todoText" maxlength="180" placeholder="Add a task…" aria-label="New task" required><input type="date" aria-label="Task date" id="newDue"><button type="submit" aria-label="Add task">＋</button></form>';
 document.querySelector('.homepage-right').prepend(section);
 const entries=()=>Array.isArray(data.todos)?data.todos:[];
-function renderTodos(){const cfg=rules(),tasks=[...entries()],done=tasks.filter(x=>x.done);if(cfg.order==='date')tasks.sort((a,b)=>(a.date||'z').localeCompare(b.date||'z'));
+function renderTodos(){const cfg=rules(),tasks=entries().filter(visibleTask),done=tasks.filter(x=>x.done);if(cfg.order==='date')tasks.sort((a,b)=>(a.date||'z').localeCompare(b.date||'z'));
 if(cfg.order==='new')tasks.reverse();
 document.getElementById('todoText').maxLength=cfg.length;
 document.getElementById('newDue').required=cfg.required;
@@ -845,14 +872,21 @@ const previous=kitRender;kitRender=function(){previous();const add=document.getE
  new MutationObserver(mirror).observe(items.H,{attributes:true,attributeFilter:['class']});mirror();
 })();
 </script><dialog id="taskOptions"><form>
-<h2>To-do rules &amp; files</h2>
+<h2>Task settings</h2>
+<fieldset><legend>GitHub auto-fetch</legend><label><input type="checkbox" name="automatic"> Load profile on open and profile switch</label>
+<small>Includes tasks. Unsaved changes stay local. Manual reload is available in Settings.</small></fieldset>
+<fieldset><legend>PIP2 tasks to show</legend>
+<div id="kinds"></div>
+<label>File prefix <input name="prefix" placeholder="All files, e.g. SJ_A2_" maxlength="70"></label>
+<small>These filters affect this browser only. Hidden tasks stay saved. The external importer controls which tasks get created.</small></fieldset>
+<details><summary>Manual task options</summary>
 <small>Checked tasks move to Done. Uncheck to restore. Limits apply to new tasks and include completed items.</small>
 <label>Maximum tasks (1–10,000)<input required type="number" name="cap" min="1" max="10000"></label>
 <label>Characters per task (1–1,000)<input required type="number" name="chars" min="1" max="1000"></label>
 <label>Display order<select name="sort"><option value="old">Oldest first</option><option value="new">Newest first</option><option value="date">Earliest date first</option></select></label>
 <div><label style="display:block"><input type="checkbox" name="mandatory"> Require dates for new tasks</label></div>
 <small>Add files in Inventory. Choose ＋ File on a task to link one. Removing a task keeps the original file.</small>
-<label>GitHub profile file on this browser<input name="filename" required maxlength="90" spellcheck="false"></label>
+</details><label>GitHub profile file on this browser<input name="filename" required maxlength="90" spellcheck="false"></label>
 <small>Each profile stores its tasks, notes and other data together. Changing this filename switches to another JSON file and reloads the page. It does not move data. Save changes first.</small>
 <div><button type="button" class="mini-btn cancel">Cancel</button> <button class="mini-btn">Apply</button></div>
 </form></dialog>
@@ -860,9 +894,11 @@ const previous=kitRender;kitRender=function(){previous();const add=document.getE
 <script>
 (()=>{
 const q=s=>document.querySelector(s);
-for(const h of document.querySelectorAll('#planner>.card:not(#launch)>.card-head,#inventory>.right-panel-heading'))h.classList.add('planner-title');
+
 const options=q('#taskOptions'),form=options.querySelector('form'),fields=form.elements;
 q('#rulesBtn').onclick=()=>{
+ const p=fetchPrefs();fields.automatic.checked=p.auto!==false;fields.prefix.value=p.prefix||'';
+ q('#kinds').innerHTML=taskKinds.map(k=>'<label><input type="checkbox" value="'+k+'" '+(p.off?.includes(k)?'':'checked')+'>'+k+'</label>').join('');
  const r=data.taskRules||{};fields.cap.value=r.limit||10000;fields.chars.value=r.length||180;fields.sort.value=r.order||'old';fields.mandatory.checked=!!r.required;fields.filename.value=PROFILE_FILES[activeProfile];options.showModal()
 };
 for(const d of [options,q('#dayEditor')])d.querySelector('.cancel').onclick=()=>d.close();
@@ -876,9 +912,12 @@ form.onsubmit=e=>{
  if(!confirm('Switch to '+file+' and reload? Its own task rules will be used. Any unsaved form drafts will be lost.'))return;
  localStorage.setItem('planner-file-'+i,file);location.reload();return
  }
- data.taskRules=r;save();options.close();render()
+ localStorage.setItem(prefsKey(),JSON.stringify({auto:fields.automatic.checked,prefix:fields.prefix.value.trim(),off:Array.from(q('#kinds').querySelectorAll(':not(:checked)[type=checkbox]'),x=>x.value)}));
+ const old=data.taskRules||{};
+ if(r.limit!==(old.limit||10000)||r.length!==(old.length||180)||r.required!==!!old.required||r.order!==(old.order||'old')){data.taskRules=r;save()}
+ options.close();render()
 };
-const shortcut=q('#rulesBtn').cloneNode(true);shortcut.id='settingsRules';shortcut.onclick=()=>{q('#githubSettingsDialog').close();q('#rulesBtn').click()};q('.github-storage').append(shortcut);
+const shortcut=q('#rulesBtn').cloneNode(true);shortcut.id='settingsRules';shortcut.textContent='Task settings';shortcut.onclick=()=>{q('#githubSettingsDialog').close();q('#rulesBtn').click()};q('.github-storage').append(shortcut);
 const editor=q('#dayEditor'),area=editor.querySelector('textarea'),btn=document.createElement('button');btn.type='button';btn.id='dayNoteButton';btn.className='mini-btn plain';
 q('#calendar .right-panel-heading').append(btn);
 let target;
@@ -886,7 +925,7 @@ btn.onclick=()=>{target=calendarSelected;area.value=data.dayNotes?.[target]||'';
 editor.querySelector('form').onsubmit=e=>{e.preventDefault();if(storageBusy)return;const notes=data.dayNotes??={};if(area.value.trim())notes[target]=area.value.trim();else delete notes[target];save();editor.close();renderCalendar()};
 const prior=renderCalendar;
 renderCalendar=function(){
- prior();const tasks=data.todos||[],dates=new Set(tasks.map(t=>t.date)),note=data.dayNotes?.[calendarSelected];
+ prior();const tasks=(data.todos||[]).filter(visibleTask),dates=new Set(tasks.map(t=>t.date)),note=data.dayNotes?.[calendarSelected];
  btn.textContent=note?'Edit note':'+ Note';btn.disabled=storageBusy;
  for(const day of document.querySelectorAll('[data-calendar-date]')){
  const k=day.dataset.calendarDate,has=!!data.dayNotes?.[k];day.classList.toggle('has-note',has);day.classList.toggle('has-task',dates.has(k));day.ariaLabel=day.getAttribute('aria-label')+(has?', note':'')+(dates.has(k)?', to-do':'')
@@ -899,15 +938,25 @@ renderCalendar=function(){
 const oldKit=kitRender;let key='';
 kitRender=function(){oldKit();const next=JSON.stringify(kitData().tabs.flatMap(t=>t.items.map(f=>[f.id,f.name])));if(next!==key){key=next;document.dispatchEvent(new Event("inventory-updated"))}};
 const list=q('#bookmarkList');
-let frame;
-function scrollName(e){
- const name=e.target.closest('.bookmark-main')?.querySelector('strong');if(!name||name.scrollWidth<=name.clientWidth)return;
- cancelAnimationFrame(frame);let start=performance.now();
- function tick(now){const max=name.scrollWidth-name.clientWidth;name.scrollLeft=Math.min(max,Math.max(0,((now-start)%(max*30+1900)-650)/30));frame=requestAnimationFrame(tick)}
- frame=requestAnimationFrame(tick)
+const timers=new Map();
+function restart(){
+ for(const id of timers.values())cancelAnimationFrame(id);
+ timers.clear();
+ for(const title of list.querySelectorAll('.bookmark-main strong')){
+  const max=title.scrollWidth-title.clientWidth;
+  title.scrollLeft=0;
+  if(max<2||!title.clientWidth)continue;
+  let start=performance.now(),last=0;
+  function step(now){
+   if(!title.isConnected)return;
+   if(now-last>30){title.scrollLeft=Math.min(max,Math.max(0,((now-start)%(max*36+2400)-1200)/36));last=now}
+   timers.set(title,requestAnimationFrame(step))
+  }
+  timers.set(title,requestAnimationFrame(step))
+ }
 }
-for(const ev of ['pointerover','focusin'])list.addEventListener(ev,scrollName);
-for(const ev of ['pointerout','focusout'])list.addEventListener(ev,e=>{const link=e.target.closest('.bookmark-main');if(link&&!link.contains(e.relatedTarget)){cancelAnimationFrame(frame);link.querySelector('strong').scrollLeft=0}});
+new MutationObserver(restart).observe(list,{childList:true,subtree:true});
+new ResizeObserver(restart).observe(list);
+document.fonts.ready.then(restart);
 })();
-</script>
-</body></html>
+</script></body></html>
