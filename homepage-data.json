@@ -218,8 +218,8 @@
       "fileId": ""
     },
     {
-      "status": "Assigned",
-      "color": "#8245bb",
+      "status": "Submitted",
+      "color": "#20814a",
       "sourceName": "SJ_A2_096",
       "kind": "qc",
       "stage": 1,
@@ -235,8 +235,8 @@
       "fileId": ""
     },
     {
-      "status": "Assigned",
-      "color": "#8245bb",
+      "status": "Submitted",
+      "color": "#20814a",
       "sourceName": "SJ_A2_097",
       "kind": "qc",
       "stage": 1,
