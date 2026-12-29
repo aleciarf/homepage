@@ -144,155 +144,119 @@
     {
       "id": "pip2-afcd93c11b911cc1bdef89a81a68572727e8a37f26e3e5f021fc58d9e597aa9a",
       "text": "[PIP2] Write desc for SJ_A2_019",
-      "done": true
+      "done": true,
+      "date": "",
+      "fileId": ""
     },
     {
       "id": "pip2-c0def096475cc09e15854b163404b081997a69ef07b581e73616cbb9dea77db1",
       "text": "[PIP2] Write desc for SJ_A2_032",
-      "done": true
+      "done": true,
+      "date": "",
+      "fileId": ""
     },
     {
       "id": "pip2-26d4a9f1817d1f4d208da76986c4d891b82a3a5bbf1e2f097494364d20c358ac",
       "text": "[PIP2] Write desc for SJ_A2_018",
-      "done": true
+      "done": true,
+      "date": "",
+      "fileId": ""
     },
     {
       "id": "pip2-88630a670b9b1837e58abd518805a907f3118dc67e732f4b5b61b6c64e821d59",
       "text": "[PIP2] Revise desc for SJ_A2_017",
-      "done": true
+      "done": true,
+      "date": "",
+      "fileId": ""
     },
     {
       "id": "pip2-ed596a165138faaec98ceaa9145bae91ddc7ad07c304c63cc7f3e77187dabc4e",
       "text": "[PIP2] Revise desc for SJ_A2_018",
-      "done": true
+      "done": true,
+      "date": "",
+      "fileId": ""
     },
     {
       "id": "pip2-62121463ef2aceeda677f658f7448f7df1c85832aa73281a917d02ad1ae0ec8e",
       "text": "[PIP2] Revise desc for SJ_A2_019",
-      "done": true
-    },
-    {
-      "id": "a619f54b-2123-4c25-a8b8-0a2ddd27705e",
-      "text": "Write PIP2 Style Guide",
-      "done": false
-    },
-    {
-      "id": "pip2-e83855d253f4e72776dc9ad59e2fd96dd98fb0088d6d0604251861ea0c408f98",
-      "text": "[PIP2] Prep media for SJ_A2_002",
-      "done": false,
-      "color": "#2563eb"
-    },
-    {
-      "id": "pip2-2a9d1b23f503dda34f63ecfe78312edc19716579436a0c72b15d2b8619d7813b",
-      "text": "[PIP2] Prep media for SJ_A2_003",
-      "done": false,
-      "color": "#2563eb"
-    },
-    {
-      "id": "pip2-3760ca122cb61d838412beab9f8cbd88d36b53eb4500880e2e33c2aa790332d7",
-      "text": "[PIP2] Revise desc for SJ_A2_032",
-      "done": false,
-      "color": ""
-    },
-    {
-      "id": "pip2-622aef6a14b7805f16a8b0f69be1042b93d91f3efe589c469a30cda70fcc7fab",
-      "text": "[PIP2] Write desc for SJ_A2_037",
-      "done": false,
-      "color": "#2563eb"
-    },
-    {
-      "id": "pip2-0a6c3e5ae2e4bb2c8e9374888cc3d92973fb6fecdb5bdb7006235af49160d517",
-      "text": "[PIP2] Write desc for SJ_A2_038",
-      "done": false,
-      "color": ""
-    },
-    {
-      "id": "pip2-a103468e1b78225b6665aaad3dbf0cbe4e58bf0214b51fbb39f195da10efaea9",
-      "text": "[PIP2] Write desc for SJ_A2_039",
-      "done": false,
-      "color": ""
-    },
-    {
-      "id": "pip2-9de55d14b0fb8fe363ae87e1a287ee542e045309afb8489b7ed56edd66ca7b08",
-      "text": "[PIP2] Write desc for SJ_A2_040",
-      "done": false,
-      "color": ""
-    },
-    {
-      "id": "pip2-256068180b258f6e266ecd14b5f50278848c0c1e516230e221a1c20a98066ad6",
-      "text": "[PIP2] Revise media for SJ_A2_002",
-      "done": false,
-      "color": ""
-    },
-    {
-      "id": "pip2-0cbad959e5306bf0f99ceb3daa16b8e45398ec17b12a725aef7d1d5c873175e9",
-      "text": "[PIP2] Revise media for SJ_A2_003",
-      "done": false,
-      "color": ""
-    },
-    {
-      "id": "pip2-v2-e85bb9b96cf6109c8c47543297135bfde91c1f30dd33f9f2decc18754929968c-qc",
-      "done": false,
+      "done": true,
       "date": "",
-      "text": "QC content for SJ_A2_068 (1/4)",
+      "fileId": ""
+    },
+    {
       "status": "Assigned",
       "color": "#8245bb",
-      "links": [
-        "",
-        "",
-        ""
-      ],
       "sourceName": "SJ_A2_068",
       "kind": "qc",
-      "stage": 1
-    },
-    {
-      "id": "pip2-v2-9f72541aa9ad8965bff3d916b3c23ae541a0559db6c77a2d0e54a16e378df94c-qc",
-      "done": false,
-      "date": "",
-      "text": "QC content for SJ_A2_069 (1/4)",
-      "status": "Assigned",
-      "color": "#8245bb",
+      "stage": 1,
       "links": [
         "",
         "",
         ""
       ],
+      "id": "pip2-v2-e85bb9b96cf6109c8c47543297135bfde91c1f30dd33f9f2decc18754929968c-qc",
+      "text": "QC content for SJ_A2_068 (1/4)",
+      "done": false,
+      "date": "",
+      "fileId": ""
+    },
+    {
+      "status": "Assigned",
+      "color": "#8245bb",
       "sourceName": "SJ_A2_069",
       "kind": "qc",
-      "stage": 1
-    },
-    {
-      "id": "pip2-v2-7a79091e2824ab4b4fb5ee8c1162cc4496798d1de010f9b5e5f808ed7a7cd8f4-qc",
-      "done": false,
-      "date": "",
-      "text": "QC content for SJ_A2_096 (1/4)",
-      "status": "Assigned",
-      "color": "#8245bb",
+      "stage": 1,
       "links": [
         "",
         "",
         ""
       ],
+      "id": "pip2-v2-9f72541aa9ad8965bff3d916b3c23ae541a0559db6c77a2d0e54a16e378df94c-qc",
+      "text": "QC content for SJ_A2_069 (1/4)",
+      "done": false,
+      "date": "",
+      "fileId": ""
+    },
+    {
+      "status": "Assigned",
+      "color": "#8245bb",
       "sourceName": "SJ_A2_096",
       "kind": "qc",
-      "stage": 1
-    },
-    {
-      "id": "pip2-v2-77db2eb09fc4d4f3ed7671782d86156bbeeae7b464a83dbedf8910dbe3580dfd-qc",
-      "done": false,
-      "date": "",
-      "text": "QC content for SJ_A2_097 (1/4)",
-      "status": "Assigned",
-      "color": "#8245bb",
+      "stage": 1,
       "links": [
         "",
         "",
         ""
       ],
+      "id": "pip2-v2-7a79091e2824ab4b4fb5ee8c1162cc4496798d1de010f9b5e5f808ed7a7cd8f4-qc",
+      "text": "QC content for SJ_A2_096 (1/4)",
+      "done": false,
+      "date": "",
+      "fileId": ""
+    },
+    {
+      "status": "Assigned",
+      "color": "#8245bb",
       "sourceName": "SJ_A2_097",
       "kind": "qc",
-      "stage": 1
+      "stage": 1,
+      "links": [
+        "",
+        "",
+        ""
+      ],
+      "id": "pip2-v2-77db2eb09fc4d4f3ed7671782d86156bbeeae7b464a83dbedf8910dbe3580dfd-qc",
+      "text": "QC content for SJ_A2_097 (1/4)",
+      "done": false,
+      "date": "",
+      "fileId": ""
     }
-  ]
+  ],
+  "taskRules": {
+    "length": 180,
+    "limit": 10000,
+    "required": false,
+    "order": "old"
+  },
+  "dayNotes": {}
 }
